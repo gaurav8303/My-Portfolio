@@ -38,15 +38,16 @@ const Hero = () => {
           </div>
 
           {/* Main Heading */}
-          <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl xl:text-[10rem] font-black mb-6 sm:mb-8 md:mb-10 tracking-tight animate-fade-in">
-            <span className="inline-block bg-gradient-to-r from-blue-600 via-cyan-500 to-blue-700 dark:from-blue-400 dark:via-cyan-300 dark:to-blue-500 bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(59,130,246,0.5)]">
-              HI, I'M
-            </span>
-            <br />
-            <span className="inline-block bg-gradient-to-r from-cyan-500 via-blue-600 to-cyan-700 dark:from-cyan-300 dark:via-blue-400 dark:to-cyan-500 bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(6,182,212,0.5)]">
-              GAURAV
-            </span>
-          </h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 tracking-tight animate-fade-in">
+  <span className="inline-block text-gray-800 dark:text-gray-200">
+    Hi, I'm
+  </span>
+  <br />
+  <span className="inline-block text-blue-600 dark:text-cyan-400">
+    Gaurav
+  </span>
+</h1>
+
           
           <div className="relative inline-block mb-6 sm:mb-8 md:mb-10 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
             <p className="text-xl sm:text-2xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground tracking-wide uppercase px-4">

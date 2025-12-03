@@ -29,7 +29,7 @@ const Hero = () => {
               {/* Rotating ring */}
               <div className="absolute -inset-2 bg-gradient-to-r from-blue-400/30 via-transparent to-blue-500/30 rounded-full opacity-50 group-hover:opacity-80 animate-spin-slow" />
               <img
-                src="https://i.postimg.cc/bYLp1JPZ/copy.jpg"
+                src="https://i.postimg.cc/Kz2G7GNG/2ei.jpg"
                 alt="Gaurav Verma"
                 className="w-56 h-56 md:w-72 md:h-72 rounded-full object-cover border-4 border-white/20 dark:border-blue-400/30 shadow-2xl relative z-10 hover:scale-110 transition-all duration-700"
                 style={{ boxShadow: '0 0 80px rgba(66, 153, 225, 0.5), 0 0 120px rgba(79, 209, 197, 0.3)' }}

@@ -24,7 +24,7 @@ const Achievements: React.FC = () => {
     {
       icon: <Award className="w-10 h-10 text-white" />,
       title: "SQL(Basics) Certification",
-      description: "The bearer of this certificate has passed the HakerRank skill certification tesx.",
+      description: "The bearer of this certificate has passed the HakerRank skill certification test.",
       image: "https://i.postimg.cc/y8HhCcxj/Screenshot-2025-11-13-222939.png",
       gradient: "from-blue-600 to-cyan-500",
     },
@@ -34,6 +34,14 @@ const Achievements: React.FC = () => {
       description:
         "Completed practical task in Cyber security by Deloitte.",
       image: "https://i.postimg.cc/Lsjr6zBc/Screenshot-2025-11-13-223349.png",
+      gradient: "from-purple-600 to-indigo-500",
+    },
+      {
+      icon: <Medal className="w-10 h-10 text-white" />,
+      title: "Java (Basic) Certification",
+      description:
+        "The bearer of this certificate has passed the HakerRank skill certification test",
+      image: "https://i.postimg.cc/T3cxt6xb/Screenshot-2025-12-23-154407.png",
       gradient: "from-purple-600 to-indigo-500",
     },
   ];

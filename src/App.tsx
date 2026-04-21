@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
+import AskAI from "./components/AskAi";
 
 const queryClient = new QueryClient();
 
@@ -22,6 +23,7 @@ const App = () => (
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>
+      <AskAI/> {/* ← add this here, outside BrowserRouter so it floats on every page */}
       </TooltipProvider>
     </ThemeProvider>
   </QueryClientProvider>
